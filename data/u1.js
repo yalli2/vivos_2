@@ -1,0 +1,29 @@
+AULA.unit({
+  n: 1, title: 'Mi rutina diaria', ko: '나의 하루 일과 — 재귀동사·시간·빈도부사',
+  goal: '재귀동사로 하루 일과를 말하고, 시간을 묻고 답하며, 빈도부사를 쓰기',
+  can: ['재귀동사 변화', '시간 묻고 답하기', '빈도부사', '하루 일과 쓰기', '🇪🇨 Ecuador'],
+  tags: ['verbos reflexivos', 'la hora', 'frecuencia', 'rutina', 'Ecuador'],
+  vocab: [
+    { g: '재귀동사 · Verbos reflexivos', w: [['despertarse (e→ie)', '잠에서 깨다', '⏰'], ['levantarse', '일어나다'], ['ducharse', '샤워하다', '🚿'], ['lavarse los dientes', '이를 닦다', '🪥'], ['peinarse', '머리를 빗다'], ['vestirse (e→i)', '옷을 입다'], ['maquillarse / afeitarse', '화장하다 / 면도하다'], ['acostarse (o→ue)', '잠자리에 들다', '🛏️'], ['dormirse (o→ue)', '잠들다', '😴'], ['llamarse', '이름이 ~이다']] },
+    { g: '일과 표현', w: [['desayunar', '아침 먹다', '🥣'], ['almorzar / comer', '점심 먹다'], ['cenar', '저녁 먹다'], ['ir al colegio', '학교에 가다'], ['volver a casa', '집에 돌아오다'], ['hacer los deberes', '숙제하다'], ['por la mañana / tarde / noche', '오전에 / 오후에 / 밤에'], ['primero, luego, después, por último', '먼저, 그다음, 그 후, 마지막으로']] },
+    { g: '시간 · La hora', w: [['¿Qué hora es?', '몇 시야?'], ['Es la una.', '1시야.'], ['Son las dos.', '2시야.'], ['Son las tres y cuarto.', '3시 15분이야.'], ['Son las cuatro y media.', '4시 반이야.'], ['Son las seis menos cuarto.', '6시 15분 전 (5시 45분)이야.'], ['¿A qué hora…? — A las siete.', '몇 시에 …? — 7시에.'], ['en punto', '정각']] },
+    { g: '빈도부사', w: [['siempre', '항상'], ['casi siempre', '거의 항상'], ['normalmente', '보통'], ['a menudo', '자주'], ['a veces', '가끔'], ['casi nunca', '거의 ~ 안 하다'], ['nunca', '절대 ~ 안 하다'], ['todos los días', '매일'], ['una vez a la semana', '일주일에 한 번']] }
+  ],
+  gram: [
+    { h: '재귀동사 변화', t: [['인칭', '재귀대명사', 'levantarse', 'acostarse (o→ue)'], ['yo', 'me', 'me levanto', 'me acuesto'], ['tú', 'te', 'te levantas', 'te acuestas'], ['él / ella / usted', 'se', 'se levanta', 'se acuesta'], ['nosotros/-as', 'nos', 'nos levantamos', 'nos acostamos'], ['vosotros/-as', 'os', 'os levantáis', 'os acostáis'], ['ellos / ellas / ustedes', 'se', 'se levantan', 'se acuestan']], tip: '재귀대명사는 **활용된 동사 앞**에 써요: *Me ducho* por la mañana. 동사원형이면 뒤에 붙여도 돼요: *Voy a ducharme.*' },
+    { h: '시간 말하기', t: [['시', '표현'], ['1:00', 'Es la una.'], ['2:00', 'Son las dos (en punto).'], ['7:15', 'Son las siete y cuarto.'], ['7:30', 'Son las siete y media.'], ['7:45', 'Son las ocho menos cuarto.'], ['7:50', 'Son las ocho menos diez.']], tip: '**1시대만 es la**, 나머지는 **son las**. “~시에”는 **a la / a las**.' },
+    { h: '빈도부사의 위치', p: '보통 동사 앞이나 문장 끝: *Siempre* me levanto a las siete. / Desayuno fruta *a veces*. **nunca**가 동사 뒤에 오면 앞에 **no**: No desayuno **nunca**. = **Nunca** desayuno.' },
+    { h: '🇪🇨 Ecuador', p: '수도는 **Quito**로, 해발 약 2,850m의 고산 도시예요. 나라 이름은 **적도(ecuador)**가 지나가서 붙었고, 다윈이 진화론의 영감을 얻은 **갈라파고스 제도**가 있어요. 화폐로 미국 달러를 써요.' }
+  ],
+  ex: [
+    { k: 'fill', t: '재귀동사 변화', d: '괄호 안 동사를 알맞게 바꾸세요.', it: ['Yo (levantarse) [me levanto] a las seis y media.', 'Tú (ducharse) [te duchas] por la noche.', 'Mi hermana (peinarse) [se peina] delante del espejo.', 'Nosotros (acostarse) [nos acostamos] a las once.', 'Vosotros (despertarse) [os despertáis] muy temprano.', 'Mis padres (vestirse) [se visten] rápido.'] },
+    { k: 'mc', t: '시간 듣기', d: '▶를 누르고 들은 시간을 고르세요.', it: [['', '*7:15|7:45|6:15', 'Son las siete y cuarto.'], ['', '3:30|*1:30|1:00', 'Es la una y media.'], ['', '9:45|*8:45|8:15', 'Son las nueve menos cuarto.'], ['', '*12:00|2:00|10:00', 'Son las doce en punto.'], ['', '5:10|*4:50|4:10', 'Son las cinco menos diez.']] },
+    { k: 'fill', t: '시간 쓰기', d: '시간을 글자로 쓰세요.', it: ['2:00 → Son las [dos].', '1:30 → Es la una y [media].', '6:15 → Son las seis y [cuarto].', '10:45 → Son las [once] menos cuarto.'] },
+    { k: 'order', t: '하루 일과 순서', d: '일과를 시간 순서대로 배열하세요.', it: ['Primero me despierto y me levanto.', 'Luego me ducho y me visto.', 'Después desayuno y voy al colegio.', 'Por último me lavo los dientes y me acuesto.'] },
+    { k: 'mc', t: '빈도부사', d: '알맞은 것을 고르세요.', it: [['월~금 매일 학교에 간다 → Voy al colegio ___.', 'nunca|*todos los días|a veces'], ['한 번도 커피를 마신 적 없다 → No bebo café ___.', 'siempre|*nunca|a menudo'], ['한 달에 한두 번 → ___ voy al cine.', 'Siempre|*A veces|Todos los días'], ['거의 매번 → ___ desayuno cereales.', '*Casi siempre|Casi nunca|Nunca']] },
+    { k: 'dlg', t: '키토의 하루', d: '대화를 듣고 질문에 답하세요.', listen: 1, lines: [['Sara', 'Pablo, ¿a qué hora te levantas?'], ['Pablo', 'Me levanto a las seis menos cuarto. El colegio está lejos.'], ['Sara', '¡Qué temprano! ¿Desayunas en casa?'], ['Pablo', 'Sí, siempre desayuno pan, queso y jugo de mora. Luego tomo el autobús a las seis y media.'], ['Sara', '¿Y por la noche?'], ['Pablo', 'Hago los deberes, ceno con mi familia y me acuesto a las diez.']], it: [['Pablo가 일어나는 시간은?', '6:15|*5:45|6:45'], ['아침 식사에 없는 것은?', '빵|치즈|*달걀'], ['버스 타는 시간은?', '6:00|*6:30|7:30'], ['잠자리에 드는 시간은?', '*10시|11시|9시 반']] },
+    { k: 'tf', t: '읽기 — 🇪🇨 Ecuador', d: '글을 읽고 맞으면 Verdadero, 틀리면 Falso.', text: 'Me llamo **Camila** y vivo en **Quito**, muy cerca de la **Mitad del Mundo**, el monumento de la línea del ecuador. Todos los días me levanto a las **seis**. Por la mañana hace frío, pero por la tarde hace sol. Los sábados **nunca** me levanto temprano: me despierto a las **diez** y desayuno con mi abuela.', it: [['Camila vive en Guayaquil.', false], ['Se levanta a las seis los días de colegio.', true], ['Los sábados se levanta temprano.', false], ['Los sábados desayuna con su abuela.', true]] },
+    { k: 'dict', t: '받아쓰기', d: '듣고 쓰세요.', it: ['Me levanto a las siete.', 'Nunca desayuno café.', 'Son las tres y media.', 'Mi hermano se acuesta tarde.'] },
+    { k: 'write', t: '나의 하루', d: '평일의 하루를 시간과 함께 5문장 이상 쓰세요 (재귀동사 3개, 빈도부사 2개 이상).', model: 'Normalmente me despierto a las seis y media. Primero me ducho y me visto. Luego desayuno con mi familia y voy al colegio a las siete y media. Por la tarde hago los deberes y a veces juego al baloncesto. Ceno a las siete y me acuesto a las once.' }
+  ]
+});

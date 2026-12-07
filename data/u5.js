@@ -1,0 +1,28 @@
+AULA.unit({
+  n: 5, title: 'En el parque natural', ko: '자연공원에서 — 동물·장소 부사·IR A + 동사원형·동사 + 전치사·수량사',
+  goal: '동물을 묘사하고, ir a + 동사원형으로 가까운 미래를 말하며, 수량사와 장소 부사를 쓰기',
+  can: ['동물 어휘', '장소 부사 (aquí · allí · arriba…)', 'IR A + 동사원형', '동사 + 전치사', '수량사 (mucho · poco · bastante…)', '🇺🇾 Uruguay'],
+  tags: ['animales', 'adverbios de lugar', 'ir a', 'futuro próximo', 'cuantificadores', 'Uruguay'],
+  vocab: [
+    { g: '동물 · Los animales', w: [['el perro / el gato', '개 / 고양이', '🐶'], ['el caballo', '말', '🐴'], ['la vaca', '소', '🐄'], ['la oveja', '양', '🐑'], ['el pájaro', '새', '🐦'], ['el pez (los peces)', '물고기', '🐟'], ['la tortuga', '거북', '🐢'], ['la serpiente', '뱀', '🐍'], ['el mono', '원숭이', '🐒'], ['el oso', '곰', '🐻'], ['el lobo marino', '바다사자', '🦭'], ['la ballena', '고래', '🐋'], ['el ñandú', '레아 (남미의 큰 새)'], ['el carpincho', '카피바라']] },
+    { g: '동물 묘사', w: [['tiene cuatro patas', '다리가 네 개다'], ['tiene alas / plumas', '날개 / 깃털이 있다'], ['tiene la cola larga', '꼬리가 길다'], ['es salvaje / doméstico', '야생이다 / 가축이다'], ['vive en el agua / en la selva', '물 / 정글에 산다'], ['come plantas / carne', '식물 / 고기를 먹는다'], ['está en peligro de extinción', '멸종 위기에 있다']] },
+    { g: '장소 부사', w: [['aquí / acá', '여기'], ['ahí', '거기'], ['allí / allá', '저기'], ['cerca / lejos', '가까이 / 멀리'], ['arriba / abajo', '위에 / 아래에'], ['dentro / fuera', '안에 / 밖에'], ['delante / detrás', '앞에 / 뒤에']] },
+    { g: '수량사', w: [['mucho / mucha / muchos / muchas', '많은'], ['poco / poca / pocos / pocas', '적은'], ['bastante(s)', '꽤 많은'], ['demasiado(s)', '너무 많은'], ['algunos / algunas', '몇몇'], ['ningún / ninguna', '하나도 ~ 없는'], ['todo / toda / todos / todas', '모든']] }
+  ],
+  gram: [
+    { h: 'IR A + 동사원형 (가까운 미래)', t: [['인칭', 'ir + a + 동사원형'], ['yo', 'voy a ver'], ['tú', 'vas a ver'], ['él / ella / usted', 'va a ver'], ['nosotros/-as', 'vamos a ver'], ['vosotros/-as', 'vais a ver'], ['ellos / ellas / ustedes', 'van a ver']], ex: [['Mañana vamos a visitar el parque natural.', '내일 우리는 자연공원에 갈 거야.'], ['¿Qué vas a hacer el sábado?', '토요일에 뭐 할 거야?']], tip: '함께 쓰는 시간 표현: mañana, esta tarde, el fin de semana, el próximo año…' },
+    { h: '동사 + 전치사', t: [['구조', '뜻', '예'], ['empezar a + 동사원형', '~하기 시작하다', 'Empieza a llover.'], ['aprender a', '~하는 것을 배우다', 'Aprendo a nadar.'], ['tratar de', '~하려고 애쓰다', 'Trato de proteger a los animales.'], ['soñar con', '~을 꿈꾸다', 'Sueño con ver ballenas.'], ['pensar en', '~에 대해 생각하다', 'Pienso en mi perro.'], ['acabar de', '막 ~했다', 'Acabo de ver un mono.']] },
+    { h: '수량사의 일치', p: '수량사가 명사 앞에 오면 성·수를 맞춰요: **muchas** tortugas, **pocos** peces. 동사를 꾸밀 때는 변하지 않아요: Los monos comen **mucho**.' },
+    { h: '🇺🇾 Uruguay', p: '수도는 **Montevideo**. 남미에서 작은 편에 속하는 나라로, 넓은 초원에 소·양이 많아요. 9~11월에는 **Punta del Este** 앞바다에서 **고래**를 볼 수 있고, 아르헨티나처럼 **mate**를 즐겨 마셔요. 1930년 제1회 월드컵 개최국이자 우승국이에요.' }
+  ],
+  ex: [
+    { k: 'fill', t: 'IR A + 동사원형', d: '가까운 미래로 쓰세요.', it: ['Yo (ver) [voy a ver] los lobos marinos.', 'Tú (sacar) [vas a sacar] muchas fotos.', 'Mi hermano (montar) [va a montar] a caballo.', 'Nosotros (caminar) [vamos a caminar] por el bosque.', 'Ellos (comer) [van a comer] en el campo.'] },
+    { k: 'fill', t: '동사 + 전치사', d: 'a, de, con, en 중 알맞은 것을 쓰세요.', it: ['Mi hermana aprende [a] montar a caballo.', 'Sueño [con] visitar las islas Galápagos.', 'Acabo [de] ver una tortuga enorme.', 'Siempre pienso [en] mi gato.', 'Tratamos [de] no hacer ruido.'] },
+    { k: 'fill', t: '수량사 일치', d: '괄호 안 수량사를 알맞게 바꾸세요.', it: ['En el parque hay (mucho) [muchas] ovejas.', 'Hay (poco) [pocos] peces en el lago.', 'No hay (ningún) [ninguna] serpiente aquí.', '(todo) [todos] los animales necesitan agua.', 'Hay (bastante) [bastantes] pájaros en el árbol.'] },
+    { k: 'mc', t: '어떤 동물일까?', d: '설명에 맞는 동물을 고르세요.', it: [['Tiene alas y plumas. Vive en los árboles.', 'el pez|*el pájaro|el oso'], ['Es muy grande y vive en el mar. No es un pez.', 'el tiburón|*la ballena|la tortuga'], ['Es doméstico y nos da leche.', 'el mono|*la vaca|el lobo marino'], ['No tiene patas y es muy largo.', '*la serpiente|el ñandú|el caballo'], ['Es el roedor más grande del mundo.', 'el ratón|*el carpincho|el gato']] },
+    { k: 'sort', t: '야생일까 가축일까?', d: '동물을 분류하세요.', cats: ['doméstico', 'salvaje'], it: [['la oveja', 0], ['el mono', 1], ['la vaca', 0], ['el oso', 1], ['el caballo', 0], ['la ballena', 1], ['el perro', 0], ['la serpiente', 1]] },
+    { k: 'dlg', t: '공원 가이드', d: '대화를 듣고 질문에 답하세요.', listen: 1, lines: [['Guía', 'Bienvenidos al parque. Allí, cerca del lago, hay muchos carpinchos.'], ['Niño', '¿Y arriba, en los árboles?'], ['Guía', 'Arriba hay algunos monos, pero hoy hay pocos. Hace mucho calor.'], ['Niña', '¿Qué vamos a hacer después?'], ['Guía', 'Después vamos a caminar hasta la playa. Vamos a ver lobos marinos.']], it: [['호수 근처에 많은 동물은?', '원숭이|*카피바라|바다사자'], ['오늘 원숭이가 적은 이유는?', '비가 와서|*아주 더워서|사람이 많아서'], ['다음에 갈 곳은?', '숲|*해변|호수']] },
+    { k: 'tf', t: '읽기 — 🇺🇾 Uruguay', d: '글을 읽고 맞으면 Verdadero, 틀리면 Falso.', text: 'Mi familia y yo vivimos en el campo, cerca de **Montevideo**. Tenemos **muchas vacas**, algunas ovejas y dos caballos. El próximo mes **vamos a ir** a **Punta del Este**. En **octubre** allí se pueden ver **ballenas** desde la playa. ¡Sueño con hacer una foto de una ballena!', it: [['La familia vive en el centro de Montevideo.', false], ['Tienen muchas vacas.', true], ['En octubre se pueden ver ballenas en Punta del Este.', true], ['Ya tiene una foto de una ballena.', false]] },
+    { k: 'write', t: '이번 주말 계획', d: 'ir a + 동사원형으로 주말 계획 4가지를 쓰고, 좋아하는 동물 하나를 묘사하세요.', model: 'Este fin de semana voy a visitar a mis abuelos. Vamos a ir al parque y vamos a montar en bici. El domingo voy a estudiar español. Mi animal favorito es el perro: es doméstico, tiene cuatro patas y es muy cariñoso.' }
+  ]
+});
